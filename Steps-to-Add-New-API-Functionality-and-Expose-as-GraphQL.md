@@ -15,7 +15,7 @@ _Naming Convention:_ We use the camel-cased version of the SOAP command as the n
 ```js
 const getTask = ({ id }: GetTaskOptions) =>  //we use typescript in the api client, so define GetTaskOptions in the types file
   this.jsonRequest({ 
-	name: 'GetTaskRequest', //The name of the SOAP command request
+	name: 'GetTask', //The name of the SOAP command request; 'Request' will automatically get appended
 	options: {id }, // variables to pass to the command, denormalized to match name that SOAP command expects
 	normalizeResponse: ({ task }) => normalize(task, CalendarItem) //function to normalize response before returning to caller
 });
